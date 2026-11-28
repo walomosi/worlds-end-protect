@@ -1,5 +1,7 @@
 # World's End Protect
 
+> **Get the build:** [`WorldsEndProtect-1.0.0.zip`](../../releases/latest) — unzip, then run install.cmd on the student side.
+
 A classroom-software guardian for Windows labs. It keeps teaching software
 (e.g. MyClass/极域-style classroom clients) running on student PCs, stops
 students from killing it or running cracked tools/viruses, and lets the teacher
